@@ -1,8 +1,8 @@
 {
  "src/sections/first-car/guides/buying-steps.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-23",
-  "hash": "035038eda1c48e7b4cd8bd10cab9f3a7"
+  "modified": "2026-11-30",
+  "hash": "018e034561d00945bdec4d26a03104f0"
  },
  "src/sections/first-car/guides/car-acquisition-tax.html": {
   "published": "2026-11-03",
@@ -31,13 +31,13 @@
  },
  "src/sections/first-car/guides/car-tax-registration.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "c9b8735efc0cadda4cd79ee14fc64b7b"
+  "modified": "2026-11-30",
+  "hash": "f0f00e9270089e124b8c3cf0ec9c04fb"
  },
  "src/sections/first-car/guides/first-car-insurance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "761fd49cdaf6cf70e5339e00cf078720"
+  "modified": "2026-11-30",
+  "hash": "d3493f64583824434d42b9fb15712b96"
  },
  "src/sections/first-car/guides/lease-rent-loan.html": {
   "published": "2026-11-03",
@@ -131,8 +131,8 @@
  },
  "src/sections/first-salary/guides/account-split.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "6991a39272ed31d96ceaa184a612761c"
+  "modified": "2026-11-30",
+  "hash": "04537c13b8acdafed405aec23730d9ec"
  },
  "src/sections/first-salary/guides/budget-planner.html": {
   "published": "2026-11-05",
@@ -191,8 +191,8 @@
  },
  "src/sections/insurance/guides/find-my-insurance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-23",
-  "hash": "cfdb66a8d5abc164686586ba17ff3ce2"
+  "modified": "2026-11-30",
+  "hash": "ecb9b934383bf30e5e4ac335df1f3e4b"
  },
  "src/sections/insurance/guides/health-checkup.html": {
   "published": "2026-11-09",
@@ -266,8 +266,8 @@
  },
  "src/sections/office/guides/reporting.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "2beb8ac9f104c24f471ecbfc6cb00ecd"
+  "modified": "2026-11-30",
+  "hash": "860af7b467c6673af74f59dd3e726221"
  },
  "src/sections/office/guides/wedding-funeral-money.html": {
   "published": "2026-11-09",
@@ -321,8 +321,8 @@
  },
  "src/sections/pay/guides/salary-convert.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "0cd0ceb1001b5e8173a36ccf39feb039"
+  "modified": "2026-11-30",
+  "hash": "2d4c3bea0699243a3670b666fa085b86"
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
