@@ -16,18 +16,18 @@
  },
  "src/sections/first-car/guides/car-budget-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "681c5464a3a33a500180be67abadb61a"
+  "modified": "2026-11-30",
+  "hash": "21e7589da43c543b6d241ad2dbaed53d"
  },
  "src/sections/first-car/guides/car-compare-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "f237cd51cf7bf6ba20092d345b42c601"
+  "modified": "2026-11-30",
+  "hash": "9c16e82456560427539f1b174b9ca7e5"
  },
  "src/sections/first-car/guides/car-loan-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "a5242d43c6c597e735515ef65df198f7"
+  "modified": "2026-11-30",
+  "hash": "2ed580a4627a57222db31f46600730c0"
  },
  "src/sections/first-car/guides/car-tax-registration.html": {
   "published": "2026-11-03",
@@ -41,8 +41,8 @@
  },
  "src/sections/first-car/guides/lease-rent-loan.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "eb90e8b3ba7fc11a00a5bd85b73ca4dc"
+  "modified": "2026-11-30",
+  "hash": "85a6b3fc7d3ce0c670c06d6a5438f087"
  },
  "src/sections/first-car/items.json": {
   "published": "2026-11-03",
@@ -116,8 +116,8 @@
  },
  "src/sections/first-home/guides/room-checklist.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-27",
-  "hash": "c05da1bc8883c2724e420f37063f8058"
+  "modified": "2026-11-30",
+  "hash": "93bc6beda6b4e9358f78c085f591656b"
  },
  "src/sections/first-home/items.json": {
   "published": "2026-11-03",
@@ -156,8 +156,8 @@
  },
  "src/sections/first-salary/guides/payslip.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "f78a87c2ccba95f04d6edb599ef4396c"
+  "modified": "2026-11-30",
+  "hash": "07e163157f3d84aeafb99f083568bc9f"
  },
  "src/sections/first-salary/guides/revolving.html": {
   "published": "2026-11-04",
@@ -291,8 +291,8 @@
  },
  "src/sections/pay/guides/annual-leave.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "a52d06b586ce8407ac4c93c0b3386a1a"
+  "modified": "2026-11-30",
+  "hash": "25bc2c5d66b3dbc0a61207c8f4b86db4"
  },
  "src/sections/pay/guides/holidays-2027.html": {
   "published": "2026-11-05",
@@ -326,8 +326,8 @@
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "9baa3fb610c6c3af2650195c099d20cc"
+  "modified": "2026-11-30",
+  "hash": "7a9883ce135f454fadacb099f15cdbe6"
  },
  "src/sections/pay/guides/take-home.html": {
   "published": "2026-11-03",
@@ -341,8 +341,8 @@
  },
  "src/sections/pay/guides/weekly-holiday-pay.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-20",
-  "hash": "d025d8b48c8ac3207e5bd25dd8db94cc"
+  "modified": "2026-11-30",
+  "hash": "09d4b129d3598ed2b9810db646258912"
  },
  "src/sections/pay/items.json": {
   "published": "2026-11-03",
@@ -356,13 +356,13 @@
  },
  "src/sections/youth/guides/job-leap-incentive.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "05c381bc7bc649cba56c10e855625b06"
+  "modified": "2026-11-30",
+  "hash": "1af3b56ad02a013cb4796700c862bc9c"
  },
  "src/sections/youth/guides/national-employment-support.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "4d753a39c953a952e58262356c493201"
+  "modified": "2026-11-30",
+  "hash": "edee83584455fdea79ef31fce603464d"
  },
  "src/sections/youth/guides/tomorrow-learning-card.html": {
   "published": "2026-11-07",
@@ -376,8 +376,8 @@
  },
  "src/sections/youth/guides/youth-housing.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "2586312a055b164854dd1ba93e256001"
+  "modified": "2026-11-30",
+  "hash": "5c0f53a0159ee2bf6ab644ef62040d4c"
  },
  "src/sections/youth/guides/youth-portal.html": {
   "published": "2026-11-03",
