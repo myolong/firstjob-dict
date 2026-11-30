@@ -16,18 +16,18 @@
  },
  "src/sections/first-car/guides/car-budget-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "681c5464a3a33a500180be67abadb61a"
+  "modified": "2026-11-30",
+  "hash": "21e7589da43c543b6d241ad2dbaed53d"
  },
  "src/sections/first-car/guides/car-compare-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "f237cd51cf7bf6ba20092d345b42c601"
+  "modified": "2026-11-30",
+  "hash": "9c16e82456560427539f1b174b9ca7e5"
  },
  "src/sections/first-car/guides/car-loan-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "a5242d43c6c597e735515ef65df198f7"
+  "modified": "2026-11-30",
+  "hash": "2ed580a4627a57222db31f46600730c0"
  },
  "src/sections/first-car/guides/car-tax-registration.html": {
   "published": "2026-11-03",
@@ -291,8 +291,8 @@
  },
  "src/sections/pay/guides/annual-leave.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "a52d06b586ce8407ac4c93c0b3386a1a"
+  "modified": "2026-11-30",
+  "hash": "25bc2c5d66b3dbc0a61207c8f4b86db4"
  },
  "src/sections/pay/guides/holidays-2027.html": {
   "published": "2026-11-05",
@@ -326,8 +326,8 @@
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "9baa3fb610c6c3af2650195c099d20cc"
+  "modified": "2026-11-30",
+  "hash": "7a9883ce135f454fadacb099f15cdbe6"
  },
  "src/sections/pay/guides/take-home.html": {
   "published": "2026-11-03",
@@ -341,8 +341,8 @@
  },
  "src/sections/pay/guides/weekly-holiday-pay.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-20",
-  "hash": "d025d8b48c8ac3207e5bd25dd8db94cc"
+  "modified": "2026-11-30",
+  "hash": "09d4b129d3598ed2b9810db646258912"
  },
  "src/sections/pay/items.json": {
   "published": "2026-11-03",
