@@ -277,6 +277,35 @@
     }
     bind(f, run);
   })();
+  /* ── 22. 야근·휴일·야간 수당 ─────────────────────────────── */
+  (function () {
+    var f = $('calc-overtime');
+    if (!f) return;
+    function run() {
+      var base = num('ot-base');
+      var monthly = $('ot-type').value === 'month';
+      var wage = monthly ? base / 209 : base;
+      var small = $('ot-size').value === 'small';
+      var ext = num('ot-ext'), night = num('ot-night'), hol = num('ot-hol'), hol8 = num('ot-hol8');
+      if (!wage) { $('ot-out').innerHTML = '<p class="note">시급이나 월 통상임금을 넣으면 계산됩니다.</p>'; return; }
+      var r = small
+        ? [ext * wage, 0, hol * wage, hol8 * wage]
+        : [ext * wage * 1.5, night * wage * 0.5, hol * wage * 1.5, hol8 * wage * 2];
+      var total = r[0] + r[1] + r[2] + r[3];
+      var list = [];
+      if (monthly) list.push(['통상시급 (월급 ÷ 209시간)', won(wage)]);
+      list.push(['연장근로 ' + ext + '시간' + (small ? ' (× 1배)' : ' (× 1.5배)'), won(r[0])]);
+      list.push(['야간 가산 ' + night + '시간' + (small ? ' (적용 안 됨)' : ' (× 0.5배)'), won(r[1])]);
+      list.push(['휴일근로 8시간 이내 ' + hol + '시간' + (small ? ' (× 1배)' : ' (× 1.5배)'), won(r[2])]);
+      list.push(['휴일근로 8시간 초과 ' + hol8 + '시간' + (small ? ' (× 1배)' : ' (× 2배)'), won(r[3])]);
+      var note = small
+        ? '상시 4명 이하 사업장은 연장·야간·휴일 가산(50%)이 적용되지 않아, 일한 시간만큼 시급으로 계산했습니다.'
+        : '야간 시간은 이미 근무시간으로 시급을 받는다고 보고 가산분 50%만 더했습니다. 연장·휴일 시간과 겹쳐도 야간 칸에 모두 넣으세요.';
+      $('ot-out').innerHTML = '<p class="big">' + won(total) + '<small>' + (small ? '연장·휴일 근무 임금' : '연장·야간·휴일 수당') + '</small></p>' + rows(list) + '<p class="note">' + note + '</p>';
+    }
+    bind(f, run);
+  })();
+
   /* ── 7. 자동차 할부 ────────────────────────────────────── */
   function monthlyPay(principal, ratePct, months) {
     var r = ratePct / 100 / 12;
