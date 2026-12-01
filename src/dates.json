@@ -66,8 +66,8 @@
  },
  "src/sections/first-day/guides/employment-contract.html": {
   "published": "2026-11-13",
-  "modified": "2026-11-13",
-  "hash": "024f5ade5f1db2bb34d0e71857487c5b"
+  "modified": "2026-12-01",
+  "hash": "dbe67adf514791bda6a915c9a6b36905"
  },
  "src/sections/first-day/guides/first-day-checklist.html": {
   "published": "2026-11-03",
@@ -79,10 +79,15 @@
   "modified": "2026-11-09",
   "hash": "9224fbb779b2df4adfffa3296979f1c2"
  },
+ "src/sections/first-day/guides/probation.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "d29af4e14a7fdb7c203793e300b900b6"
+ },
  "src/sections/first-day/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "c8591f51e7950c35c2d0e63eaa4a2fe5"
+  "modified": "2026-12-01",
+  "hash": "5661bd4b5986786a520e0fbe228d7069"
  },
  "src/sections/first-day/section.json": {
   "published": "2026-11-03",
@@ -286,13 +291,18 @@
  },
  "src/sections/pay/guides/annual-leave-planner.html": {
   "published": "2026-11-20",
-  "modified": "2026-11-20",
-  "hash": "31fdf39ff8e392832ce5329f46356b7b"
+  "modified": "2026-12-01",
+  "hash": "860d098b9c9e7d208ace88a2db541a8c"
  },
  "src/sections/pay/guides/annual-leave.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "25bc2c5d66b3dbc0a61207c8f4b86db4"
+  "modified": "2026-12-01",
+  "hash": "9db10408c1a25659f2d7483a34a87706"
+ },
+ "src/sections/pay/guides/changes-2027.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "2e272f88e189a22d56960a8f68588a2b"
  },
  "src/sections/pay/guides/holidays-2027.html": {
   "published": "2026-11-05",
@@ -301,33 +311,38 @@
  },
  "src/sections/pay/guides/insurance-rates.html": {
   "published": "2026-11-09",
-  "modified": "2026-11-09",
-  "hash": "b6d3d02c719a77fc0e283300e41c06d3"
+  "modified": "2026-12-01",
+  "hash": "dad31f22e57e5465296ff936ec2722da"
  },
  "src/sections/pay/guides/minimum-wage-2027.html": {
   "published": "2026-11-26",
-  "modified": "2026-11-26",
-  "hash": "bb610408cdcad218a8ac4ad8ab9cc500"
+  "modified": "2026-12-01",
+  "hash": "b8c7328bee7cee6425508fb98dc2d6c0"
+ },
+ "src/sections/pay/guides/overtime-pay.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "d73088f509439c34a08edb46dcada55b"
  },
  "src/sections/pay/guides/parental-leave-pay.html": {
   "published": "2026-11-16",
-  "modified": "2026-11-20",
-  "hash": "fe64fea60d3ad27055d603d23c6b9624"
+  "modified": "2026-12-01",
+  "hash": "25febff1e371216ce9a0d387cbcdf6b3"
  },
  "src/sections/pay/guides/resignation.html": {
   "published": "2026-11-06",
-  "modified": "2026-11-07",
-  "hash": "60e68ee61dfe4985c6d218bd640dd098"
+  "modified": "2026-12-01",
+  "hash": "8db7616f304cda7881e30a22106c055e"
  },
  "src/sections/pay/guides/salary-convert.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "2d4c3bea0699243a3670b666fa085b86"
+  "modified": "2026-12-01",
+  "hash": "af65e57ee2982e3bfd522483f00ad658"
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "7a9883ce135f454fadacb099f15cdbe6"
+  "modified": "2026-12-01",
+  "hash": "fa31f04943a5eeea969ed84a5a85b311"
  },
  "src/sections/pay/guides/take-home.html": {
   "published": "2026-11-03",
@@ -336,18 +351,23 @@
  },
  "src/sections/pay/guides/unemployment.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "a464e58e56be0d9a4edc612beea5ff42"
+  "modified": "2026-12-01",
+  "hash": "00d54d624eb25e6bb6b723a51c4b32bd"
  },
  "src/sections/pay/guides/weekly-holiday-pay.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "09d4b129d3598ed2b9810db646258912"
+  "modified": "2026-12-01",
+  "hash": "f3db06d691f66869c50ee1c727b86ee9"
+ },
+ "src/sections/pay/guides/workplace-harassment-wage-arrears.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "d11bfd40ad8d54cb9e7d96da351c6b95"
  },
  "src/sections/pay/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-26",
-  "hash": "81ce1dc1a161222b223cfb1ffcaf403e"
+  "modified": "2026-12-01",
+  "hash": "b59aa365c4424d80914a3d6a5fb2c2c8"
  },
  "src/sections/pay/section.json": {
   "published": "2026-11-03",
