@@ -228,6 +228,7 @@ def read_guides(folder, section_id):
             "calc_hint": meta.get("calc_hint", ""),
             "short": meta.get("short", ""),
             "home": meta.get("home") == "yes",
+            "related": [x.strip() for x in meta.get("related", "").split(",") if x.strip()],
             "body": body.strip().replace('href="/', f'href="{BASE_PATH}/').replace('src="/', f'src="{BASE_PATH}/'),
         })
     return sorted(guides, key=lambda g: g["order"])
@@ -422,6 +423,9 @@ def search_index(sections):
     return rows
 
 
+HOME_GUIDES = 20  # 홈 "첫직장 가이드" 목록 수. home: yes 글이 먼저 들어간다.
+
+
 def build_home(sections):
     groups = {}
     for s in sections:
@@ -440,10 +444,10 @@ def build_home(sections):
     # front matter에 home: yes 인 가이드는 홈 목록 맨 위에 고정한다.
     picked = [g for s in sections for g in s["guides"] if g.get("home")]
     depth = 0
-    while len(picked) < 12 and any(len(s["guides"]) > depth for s in sections):
+    while len(picked) < HOME_GUIDES and any(len(s["guides"]) > depth for s in sections):
         picked += [s["guides"][depth] for s in sections if len(s["guides"]) > depth and not s["guides"][depth].get("home")]
         depth += 1
-    all_guides = picked[:12]
+    all_guides = picked[:HOME_GUIDES]
     body = f"""
 <section class="home-search">
   <h1>첫 직장, 막힐 때 꺼내 보는 컨닝페이퍼</h1>
@@ -525,10 +529,19 @@ def build_section(section, sections):
     ))
 
     guides = section["guides"]
+    by_path = {x["path"]: x for s in sections for x in s["guides"]}
     for i, g in enumerate(guides):
         pub, mod = page_dates(g["file"])
         LASTMOD[g["path"]] = mod
-        related = [guides[(i + k) % len(guides)] for k in (1, 2, 3) if len(guides) > k]
+        # front matter의 related: (다른 메뉴 글도 가능)를 먼저, 같은 메뉴의 다음 글로 채워 최대 4개.
+        related = [by_path[r] for r in g["related"] if r in by_path and r != g["path"]]
+        for k in (1, 2, 3):
+            nxt = guides[(i + k) % len(guides)] if len(guides) > k else None
+            if nxt and nxt not in related and nxt is not g and len(related) < 4:
+                related.append(nxt)
+        missing = [r for r in g["related"] if r not in by_path]
+        if missing:
+            raise SystemExit(f"{g['path']}: related 경로 없음 {missing}")
         related_html = (
             f'<h2>함께 보면 좋은 가이드</h2><ul class="cards">\n{guide_cards(related)}\n</ul>' if related else ""
         )
