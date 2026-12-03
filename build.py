@@ -222,6 +222,7 @@ def read_guides(folder, section_id):
             "path": f"/{section_id}/{f.stem}/",
             "title": meta["title"],
             "description": meta["description"],
+            "answer": meta.get("answer", ""),
             "order": int(meta.get("order", 99)),
             "calc": meta.get("calc") == "yes",
             "calc_rank": int(meta.get("calc_rank", 99)),
@@ -470,7 +471,11 @@ def build_home(sections):
 </section>
 <script src="{asset('/assets/home.js')}" defer></script>
 """
-    json_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL + "/", "inLanguage": "ko"}
+    json_ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": SITE_URL + "/#site", "name": SITE_NAME, "url": SITE_URL + "/", "inLanguage": "ko",
+         "description": SITE_TAGLINE, "publisher": {"@id": SITE_URL + "/#org"}},
+        org_ld(),
+    ]}
     write("/", layout(
         title=SITE_NAME, page_title=f"{SITE_NAME} - {SITE_TAGLINE}",
         description=f"{SITE_TAGLINE}. " + ", ".join(s["short"] for s in sections) + " 정보를 검색표와 가이드로 한눈에 정리했습니다.",
@@ -550,6 +555,7 @@ def build_section(section, sections):
 <article class="article">
   <h1>{esc(g['title'])}</h1>
   {date_line(pub, mod)}
+  {answer_box(g.get('answer'))}
   {g['body']}
   {sources_html(g['sources'])}
   <p class="disclaimer">{esc(section['disclaimer'])}</p>
@@ -564,12 +570,21 @@ def build_section(section, sections):
         ld = {"@context": "https://schema.org", "@graph": [
             {
                 "@type": "Article", "headline": g["title"], "description": g["description"],
+                **({"abstract": g["answer"]} if g.get("answer") else {}),
                 "datePublished": pub, "dateModified": mod, "inLanguage": "ko", "mainEntityOfPage": SITE_URL + g["path"],
                 "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/"},
                 "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/"},
             },
             ld,
         ]}
+        if g.get("calc"):
+            ld["@graph"].append({
+                "@type": "WebApplication", "name": g.get("short") or g["title"], "url": SITE_URL + g["path"],
+                "description": g.get("answer") or g["description"], "applicationCategory": "FinanceApplication",
+                "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko", "isAccessibleForFree": True,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+                "publisher": {"@id": SITE_URL + "/#org"},
+            })
         faq = faq_ld(g["body"])
         if faq:
             ld["@graph"].append(faq)
@@ -578,6 +593,20 @@ def build_section(section, sections):
 
 def calc_script(g):
     return f'<script src="{asset("/assets/calc.js")}" defer></script>' if g.get("calc") else ""
+
+
+def answer_box(text):
+    """글 맨 위 '핵심 답' 상자. AI 답변·검색 요약이 첫 문단을 가장 많이 인용하므로 숫자가 든 답을 먼저 보여 준다."""
+    if not text:
+        return ""
+    return f'<p class="answer"><span class="answer-tag">핵심 답</span> {esc(text)}</p>'
+
+
+def org_ld():
+    return {
+        "@type": "Organization", "@id": SITE_URL + "/#org", "name": SITE_NAME, "url": SITE_URL + "/",
+        "logo": SITE_URL + "/assets/icon-512.png", "email": CONTACT_EMAIL, "description": SITE_TAGLINE,
+    }
 
 
 def breadcrumbs(trail):
@@ -614,8 +643,13 @@ def build_static_pages(sections):
 <li><strong>공식 자료로 확인합니다.</strong> 급여·퇴직금·연차·최저임금처럼 법으로 정해진 내용은 국가법령정보센터의 현행 법령과 고용노동부·국세청 등 담당 기관의 안내를 보고 씁니다. 각 글 아래 '관련 공식 자료'에 확인한 출처를 적어 둡니다.</li>
 <li><strong>숫자는 예시로 보여 줍니다.</strong> "월급 300만원이면 얼마"처럼 실제 숫자를 넣은 예시를 함께 실어, 계산기 결과를 어떻게 읽는지 알 수 있게 합니다.</li>
 <li><strong>해마다 고칩니다.</strong> 최저임금, 4대보험 요율, 각종 상한액은 매년 바뀝니다. 새해가 되면 바뀐 기준을 확인해 계산기와 글을 고치고, 글마다 작성일과 최종 수정일을 표시합니다.</li>
+<li><strong>답부터 적습니다.</strong> 글 맨 위 '핵심 답'에 질문에 대한 답을 숫자와 함께 한두 문장으로 먼저 적고, 계산 방법과 예외는 그 아래에 풀어 씁니다.</li>
 <li><strong>특정 상품을 권하지 않습니다.</strong> 보험사, 카드, 대출, 자동차 브랜드 등 특정 회사나 상품을 추천하지 않습니다. 고르는 기준과 비교하는 방법까지만 안내합니다.</li>
 </ul>
+<h2>누가 운영하나요</h2>
+<p>{esc(SITE_NAME)}은 회사 생활과 돈 관리를 처음 시작하는 사람의 눈높이로 개인이 운영합니다. 특정 기업·금융회사와 제휴하지 않습니다. 문의는 <a href="mailto:{esc(CONTACT_EMAIL)}">{esc(CONTACT_EMAIL)}</a>로 받습니다.</p>
+<h2>인용과 출처 표기</h2>
+<p>계산 예시와 표는 블로그, 커뮤니티, AI 답변 등에서 자유롭게 인용해도 됩니다. 인용할 때는 해당 페이지 주소와 기준 연도를 함께 남겨 주세요. 사이트 전체 목록은 <a href="{url('/llms.txt')}">llms.txt</a>에서 한 번에 볼 수 있습니다.</p>
 <h2>계산기와 정보 이용 시 참고사항</h2>
 <p>계산기는 입력한 숫자를 내 브라우저 안에서 계산하며, 입력값을 서버로 보내지 않습니다. 결과는 2026년 요율과 법령의 일반적인 기준으로 만든 추정치입니다. 회사의 급여 규정, 비과세 항목, 가족 상황에 따라 실제 금액은 달라질 수 있습니다. 지원제도는 해마다 조건과 금액이 바뀌므로, 신청 전에는 고용24·복지로·온통청년 등 공식 누리집에서 최신 공고를 꼭 확인해 주세요.</p>
 <p>이 사이트의 정보는 일반적인 참고 자료입니다. 내 상황에 대한 법률·세무·노무 판단이 필요하다면 고용노동부 고객상담센터(국번 없이 1350), 국세청 상담센터(국번 없이 126), 대한법률구조공단 같은 공식 상담 창구를 이용해 주세요.</p>
@@ -656,13 +690,48 @@ def build_static_pages(sections):
 """),
     }
     for path, (title, desc, body) in pages.items():
-        write(path, layout(title=title, description=desc, path=path, body=body, sections=sections))
+        ld = None
+        if path == "/about/":
+            ld = {"@context": "https://schema.org", "@graph": [
+                {"@type": "AboutPage", "name": title, "url": SITE_URL + path, "description": desc, "inLanguage": "ko",
+                 "about": {"@id": SITE_URL + "/#org"}},
+                org_ld(),
+            ]}
+        write(path, layout(title=title, description=desc, path=path, body=body, sections=sections, json_ld=ld))
 
     write("/404.html", layout(
         title="페이지를 찾을 수 없습니다", description="요청하신 페이지를 찾을 수 없습니다.", path="/404.html",
         body=f'<h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 삭제된 페이지입니다.</p><p><a class="btn" href="{url("/")}">홈으로 가기</a></p>',
         sections=sections, noindex=True,
     ))
+
+
+# AI 검색·답변 서비스 크롤러. 모두 허용한다는 것을 이름으로 적어 둔다.
+AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+           "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "Yeti"]
+
+
+def llms_txt(sections):
+    """AI가 사이트 구성을 한 번에 파악하도록 돕는 /llms.txt (llmstxt.org 형식)."""
+    calcs = [g for s in sections for g in s["guides"] if g.get("calc")]
+    out = [f"# {SITE_NAME}", "", f"> {SITE_TAGLINE}. 사회초년생이 자주 찾는 월급·퇴직금·연차·4대보험 계산, 회사 용어, 청년 지원제도, 첫 자취·첫차 정보를 2026년 기준으로 정리한 한국어 사이트입니다.", ""]
+    out += [
+        "- 모든 글은 첫 문단에 숫자가 든 '핵심 답'을 두고, 아래에 계산 예시·표·자주 묻는 질문·확인한 공식 자료(법령, 고용노동부·국세청 등)를 붙입니다.",
+        "- 계산기는 브라우저 안에서만 계산하며 입력값을 저장하지 않습니다. 특정 금융·보험 상품을 추천하지 않습니다.",
+        "- 최저임금·요율·상한액은 해마다 바뀌므로 각 글의 작성일·최종 수정일을 함께 확인해 주세요.",
+        f"- 인용할 때는 해당 페이지 주소를 출처로 남겨 주세요. 오류 제보: {CONTACT_EMAIL}",
+        "",
+        f"## 계산기 ({len(calcs)}개)",
+        "",
+    ]
+    out += [f"- [{g.get('short') or g['title']}]({SITE_URL}{g['path']}): {g.get('answer') or g['description']}" for g in calcs]
+    out.append("")
+    for s in sections:
+        out += [f"## {s['title']}", ""]
+        out += [f"- [{g['title']}]({SITE_URL}{g['path']}): {g.get('answer') or g['description']}" for g in s["guides"] if not g.get("calc")]
+        out.append("")
+    out += ["## 사이트 정보", "", f"- [사이트 소개]({SITE_URL}/about/): 만드는 방식, 업데이트 기준", f"- [문의]({SITE_URL}/contact/)", ""]
+    return "\n".join(out)
 
 
 def build_meta_files(sections):
@@ -684,7 +753,9 @@ def build_meta_files(sections):
         f"{items}\n</channel></rss>\n",
         encoding="utf-8",
     )
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    robots = "".join(f"User-agent: {b}\n" for b in AI_BOTS) + "Allow: /\n\nUser-agent: *\nAllow: /\n\n"
+    (OUT / "robots.txt").write_text(robots + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(sections), encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     if CUSTOM_DOMAIN:
         (OUT / "CNAME").write_text(CUSTOM_DOMAIN + "\n", encoding="utf-8")

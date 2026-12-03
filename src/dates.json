@@ -1,48 +1,48 @@
 {
  "src/sections/first-car/guides/buying-steps.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "018e034561d00945bdec4d26a03104f0"
+  "modified": "2026-12-03",
+  "hash": "f0f2977f6bf8f8de98c90efbaea43a37"
  },
  "src/sections/first-car/guides/car-acquisition-tax.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "8297731d6c288f1f4e2e0325c517e2b5"
+  "modified": "2026-12-03",
+  "hash": "1571d80da148e3e5f45d36907c255b42"
  },
  "src/sections/first-car/guides/car-annual-tax.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "0637c872a1c7a70003635462cf02641c"
+  "modified": "2026-12-03",
+  "hash": "d1034587739b1c0857166b141a64afb9"
  },
  "src/sections/first-car/guides/car-budget-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "9890a7a451bff6aefc64d0c67ed35cd0"
+  "modified": "2026-12-03",
+  "hash": "9be3660006f007c596a876c43238f077"
  },
  "src/sections/first-car/guides/car-compare-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "9c16e82456560427539f1b174b9ca7e5"
+  "modified": "2026-12-03",
+  "hash": "d4b23aeb049b707c0de40d6c13dc01cd"
  },
  "src/sections/first-car/guides/car-loan-calculator.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "2ed580a4627a57222db31f46600730c0"
+  "modified": "2026-12-03",
+  "hash": "5ef015d37fd3874a7bec8f00b237860e"
  },
  "src/sections/first-car/guides/car-tax-registration.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "f0f00e9270089e124b8c3cf0ec9c04fb"
+  "modified": "2026-12-03",
+  "hash": "8b4844b07a862a2f6989cdcd8f30baf7"
  },
  "src/sections/first-car/guides/first-car-insurance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "d3493f64583824434d42b9fb15712b96"
+  "modified": "2026-12-03",
+  "hash": "7de1058940fd6a2b510df6e37f929d5e"
  },
  "src/sections/first-car/guides/lease-rent-loan.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "85a6b3fc7d3ce0c670c06d6a5438f087"
+  "modified": "2026-12-03",
+  "hash": "c7dd7353a2a6d56f24ba8bdb160b0a37"
  },
  "src/sections/first-car/items.json": {
   "published": "2026-11-03",
@@ -56,33 +56,33 @@
  },
  "src/sections/first-day/guides/ai-cover-letter-check.html": {
   "published": "2026-11-16",
-  "modified": "2026-11-16",
-  "hash": "14cc6312a96433469b5d8dd4cbdd7ab1"
+  "modified": "2026-12-03",
+  "hash": "c41caa63f894ff63ddf09940d5b29d2b"
  },
  "src/sections/first-day/guides/ai-interview.html": {
   "published": "2026-11-16",
-  "modified": "2026-11-16",
-  "hash": "f31ed8cf86f91fd05fc18b63d7a8e63c"
+  "modified": "2026-12-03",
+  "hash": "51990597a105821c2562dbc93346f78c"
  },
  "src/sections/first-day/guides/employment-contract.html": {
   "published": "2026-11-13",
-  "modified": "2026-12-01",
-  "hash": "dbe67adf514791bda6a915c9a6b36905"
+  "modified": "2026-12-03",
+  "hash": "0b065b42c0906710501b21853dc7a0bd"
  },
  "src/sections/first-day/guides/first-day-checklist.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "933f284b4021f771b91e35893b6263e3"
+  "modified": "2026-12-03",
+  "hash": "962175e2f87d87e1f7c5dea4a30db50e"
  },
  "src/sections/first-day/guides/first-week.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "650a9d90c190eb10d56d51af2033d5e9"
+  "modified": "2026-12-03",
+  "hash": "e84b8296a01021cfd14f7b612f10f11b"
  },
  "src/sections/first-day/guides/probation.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-02",
-  "hash": "815ef9a0ccd163855bb2534f0494a84c"
+  "modified": "2026-12-03",
+  "hash": "ebeb7e01f816b661f32af236c692f2fc"
  },
  "src/sections/first-day/items.json": {
   "published": "2026-11-03",
@@ -96,33 +96,33 @@
  },
  "src/sections/first-home/guides/first-week.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "e482786cbf29edcb0ade4b25b03680e2"
+  "modified": "2026-12-03",
+  "hash": "95f719c93cca8f7c1ee09cd27a9d8ef6"
  },
  "src/sections/first-home/guides/jeonse-vs-wolse.html": {
   "published": "2026-11-12",
-  "modified": "2026-11-27",
-  "hash": "cbe1077368ee95df9cb4e133c587d5d2"
+  "modified": "2026-12-03",
+  "hash": "12fa040068f14b7aa02f25a9f0dbf230"
  },
  "src/sections/first-home/guides/living-cost.html": {
   "published": "2026-11-16",
-  "modified": "2026-12-02",
-  "hash": "39120c51166b01384ada43cac957315b"
+  "modified": "2026-12-03",
+  "hash": "3c9f803e5171e97f6459305069edff5b"
  },
  "src/sections/first-home/guides/move-in-report.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "7a30fe41cf515d3ad346a751c0519827"
+  "modified": "2026-12-03",
+  "hash": "df951fef4cf2411dcf3206ee8d934819"
  },
  "src/sections/first-home/guides/registry-check.html": {
   "published": "2026-11-27",
-  "modified": "2026-12-02",
-  "hash": "680af837ab0e7b4c4002d6133f0db596"
+  "modified": "2026-12-03",
+  "hash": "9a50f1396c7ba6c6f1d663df2f9ef855"
  },
  "src/sections/first-home/guides/room-checklist.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "93bc6beda6b4e9358f78c085f591656b"
+  "modified": "2026-12-03",
+  "hash": "1d459621679bc67abfb5af5a8ed0ce2a"
  },
  "src/sections/first-home/items.json": {
   "published": "2026-11-03",
@@ -136,48 +136,48 @@
  },
  "src/sections/first-salary/guides/account-split.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "04537c13b8acdafed405aec23730d9ec"
+  "modified": "2026-12-03",
+  "hash": "d2f0490e2b1a9393f93b531fa314b34c"
  },
  "src/sections/first-salary/guides/budget-planner.html": {
   "published": "2026-11-05",
-  "modified": "2026-11-16",
-  "hash": "22cbecb7295c75c380848592dfb23749"
+  "modified": "2026-12-03",
+  "hash": "d60c9e449c4284c8bb79a054398ad316"
  },
  "src/sections/first-salary/guides/check-vs-credit-card.html": {
   "published": "2026-11-04",
-  "modified": "2026-11-23",
-  "hash": "682996dc33288ce18b6cb5fdd8d42d1c"
+  "modified": "2026-12-03",
+  "hash": "238dd9616b06cd843cb80271bda3e8a5"
  },
  "src/sections/first-salary/guides/credit-score.html": {
   "published": "2026-11-04",
-  "modified": "2026-11-07",
-  "hash": "c38ddd43f73243ad3d6b5d2e333df596"
+  "modified": "2026-12-03",
+  "hash": "c7eece5c143e099a61eef73686ffb33c"
  },
  "src/sections/first-salary/guides/hometax-year-end-guide.html": {
   "published": "2026-11-24",
-  "modified": "2026-11-24",
-  "hash": "b8a1c1f2c18cbf1e2c7b3c71bcf6d11a"
+  "modified": "2026-12-03",
+  "hash": "bb6b0713df242302298b430b3abed231"
  },
  "src/sections/first-salary/guides/payslip.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "10cd885d1e0a3769277c50a328f39522"
+  "modified": "2026-12-03",
+  "hash": "8e2a3daaeae51677445ce0ebe944f6d2"
  },
  "src/sections/first-salary/guides/revolving.html": {
   "published": "2026-11-04",
-  "modified": "2026-12-02",
-  "hash": "17f2860b33c619f539ee31a6d5ef430a"
+  "modified": "2026-12-03",
+  "hash": "63157f8019e099eceb1b8b00685457d1"
  },
  "src/sections/first-salary/guides/savings-interest.html": {
   "published": "2026-11-12",
-  "modified": "2026-11-16",
-  "hash": "ca1e2834e090b86d5700b4d487157374"
+  "modified": "2026-12-03",
+  "hash": "5ee61b96b5239b559e6930bc7b036614"
  },
  "src/sections/first-salary/guides/year-end-tax.html": {
   "published": "2026-11-06",
-  "modified": "2026-12-02",
-  "hash": "e258a2a0dc336ade247ac8afa324b3ab"
+  "modified": "2026-12-03",
+  "hash": "ca5557d70acf75353b54a1e58c5a65f6"
  },
  "src/sections/first-salary/items.json": {
   "published": "2026-11-03",
@@ -191,43 +191,43 @@
  },
  "src/sections/insurance/guides/cancer-surgery.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "34545b694a8ef9545f9eaf1226630fa9"
+  "modified": "2026-12-03",
+  "hash": "21fd0f4e5567bfb2b6e20696211dfd95"
  },
  "src/sections/insurance/guides/find-my-insurance.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-30",
-  "hash": "ecb9b934383bf30e5e4ac335df1f3e4b"
+  "modified": "2026-12-03",
+  "hash": "5c3c97e2bb8a6100c4dde56e99ddc4b4"
  },
  "src/sections/insurance/guides/health-checkup.html": {
   "published": "2026-11-09",
-  "modified": "2026-12-02",
-  "hash": "0fb091c2d3b688de8cfc787cbdb4c809"
+  "modified": "2026-12-03",
+  "hash": "7eab424d107788624dac3df29ba35659"
  },
  "src/sections/insurance/guides/insurance-priority.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "0a90dda562bcedc00db1ec7e59d822ed"
+  "modified": "2026-12-03",
+  "hash": "29d5d05d8294bb3c06fe8d42576e305b"
  },
  "src/sections/insurance/guides/national-pension.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "191a3078a7a952d956a52e7e24b1dcf0"
+  "modified": "2026-12-03",
+  "hash": "376ae6797f275c375e451e4f366e3827"
  },
  "src/sections/insurance/guides/pension-compare.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "726a91c66181f37f23717e52e0873886"
+  "modified": "2026-12-03",
+  "hash": "7b1f5cf32b0308a695c0375590b4721b"
  },
  "src/sections/insurance/guides/retirement-pension.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "be23fcefc23986a20e3a25c747ea2820"
+  "modified": "2026-12-03",
+  "hash": "58631b061d91e5034bc94e93acceae28"
  },
  "src/sections/insurance/guides/silson-basics.html": {
   "published": "2026-11-03",
-  "modified": "2026-11-07",
-  "hash": "a588ec359f1f41368954af707f02da42"
+  "modified": "2026-12-03",
+  "hash": "d2c83b87559f41169c26dab3e04a0f2a"
  },
  "src/sections/insurance/items.json": {
   "published": "2026-11-03",
@@ -241,43 +241,43 @@
  },
  "src/sections/office/guides/abbreviations.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "3ec08d4a31fead0d210c2f68c13116c0"
+  "modified": "2026-12-03",
+  "hash": "060808b683e87ac6873e533445f689f9"
  },
  "src/sections/office/guides/business-loanwords.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "b0a54ba3bcfc940bebc1713945f3180a"
+  "modified": "2026-12-03",
+  "hash": "e04938de990fcccff5868bd35c119063"
  },
  "src/sections/office/guides/business-manners.html": {
   "published": "2026-11-10",
-  "modified": "2026-12-02",
-  "hash": "454a0a1332329eeaf558ef9cba5f54c9"
+  "modified": "2026-12-03",
+  "hash": "9f623099760cdf660eea5573b2d30c86"
  },
  "src/sections/office/guides/email-basics.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "51bbc8e2fa71f74506cc1f0ff725e726"
+  "modified": "2026-12-03",
+  "hash": "25691854933a07b2ecae01679731a3bc"
  },
  "src/sections/office/guides/excel-functions.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-02",
-  "hash": "d4c66987541ff72c8b1886889e3b84f3"
+  "modified": "2026-12-03",
+  "hash": "b1173121cdf97efe45bceb23f0caae3c"
  },
  "src/sections/office/guides/hangul-abbreviations.html": {
   "published": "2026-11-23",
-  "modified": "2026-12-02",
-  "hash": "a0396f4c83a99c40f02e312927da2e7b"
+  "modified": "2026-12-03",
+  "hash": "b1dde5dca549b1cb058dc77ab4449544"
  },
  "src/sections/office/guides/reporting.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "253cfa1ff9341be92bbeb65ed5b2fe57"
+  "modified": "2026-12-03",
+  "hash": "b47aec60d4f6971aaaa3e624711b01c2"
  },
  "src/sections/office/guides/wedding-funeral-money.html": {
   "published": "2026-11-09",
-  "modified": "2026-12-02",
-  "hash": "94aef958e8d649e9fdc13139e56ebfba"
+  "modified": "2026-12-03",
+  "hash": "f97ed67bfb544432fb705502054a661c"
  },
  "src/sections/office/items.json": {
   "published": "2026-11-03",
@@ -291,78 +291,78 @@
  },
  "src/sections/pay/guides/annual-leave-planner.html": {
   "published": "2026-11-20",
-  "modified": "2026-12-02",
-  "hash": "13fe95bf99116f5c2b427ba8e7b731ca"
+  "modified": "2026-12-03",
+  "hash": "1beaaef5f95f3dd58d462d29211357aa"
  },
  "src/sections/pay/guides/annual-leave.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "566583e0884b0e2574ceda961b46b7b6"
+  "modified": "2026-12-03",
+  "hash": "338721ed4a376fa57f31fde92bcd19fb"
  },
  "src/sections/pay/guides/changes-2027.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-02",
-  "hash": "92785306e3068edc4d2d04fd77ca89a7"
+  "modified": "2026-12-03",
+  "hash": "17f225c8e83f97cd221cb6e40a93c482"
  },
  "src/sections/pay/guides/holidays-2027.html": {
   "published": "2026-11-05",
-  "modified": "2026-12-02",
-  "hash": "badf28c1d4e334f51faa37bcaa20196a"
+  "modified": "2026-12-03",
+  "hash": "154fc023fbefcfaab5daa0ab88c66c9b"
  },
  "src/sections/pay/guides/insurance-rates.html": {
   "published": "2026-11-09",
-  "modified": "2026-12-01",
-  "hash": "dad31f22e57e5465296ff936ec2722da"
+  "modified": "2026-12-03",
+  "hash": "be44f7c98362f83aa9b1f7f1d6daece8"
  },
  "src/sections/pay/guides/minimum-wage-2027.html": {
   "published": "2026-11-26",
-  "modified": "2026-12-02",
-  "hash": "88b478a5de40cb8208eef43c347daa1c"
+  "modified": "2026-12-03",
+  "hash": "27c04425f7306d123b21943cacf0b646"
  },
  "src/sections/pay/guides/overtime-pay.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-02",
-  "hash": "69e9b9a18895d5a0b94fb9bba7137beb"
+  "modified": "2026-12-03",
+  "hash": "3589e8a9f8d0be3e87dbb5ae0a67124f"
  },
  "src/sections/pay/guides/parental-leave-pay.html": {
   "published": "2026-11-16",
-  "modified": "2026-12-02",
-  "hash": "fa25986c347e57bd887b19c23bc1335e"
+  "modified": "2026-12-03",
+  "hash": "058ea074780fa0504a53c78f351ef115"
  },
  "src/sections/pay/guides/resignation.html": {
   "published": "2026-11-06",
-  "modified": "2026-12-02",
-  "hash": "14b5e22764286678365d63727b26cf53"
+  "modified": "2026-12-03",
+  "hash": "4fa5f084f1e70cb1f544f984732905f5"
  },
  "src/sections/pay/guides/salary-convert.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "bb053e77db5108163f39a9b0ac16a33b"
+  "modified": "2026-12-03",
+  "hash": "ce5ac65e44e25268c2f43650735eaf3c"
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "842fab781f4edad379a9d2913b48e1e0"
+  "modified": "2026-12-03",
+  "hash": "8fe0e2d67a811f971457e105b15a1490"
  },
  "src/sections/pay/guides/take-home.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "32936e8a6d320515b7a90a91f4cf22ad"
+  "modified": "2026-12-03",
+  "hash": "d8f7cfda8b9830f9bcb994c24b0c1a41"
  },
  "src/sections/pay/guides/unemployment.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "98e89eee508d65d61e4dbf31ca73a659"
+  "modified": "2026-12-03",
+  "hash": "8a75dd1fc6b5d56fe9d3343a8eded5b4"
  },
  "src/sections/pay/guides/weekly-holiday-pay.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "26845a0d78e695dd8c6ca4e284597774"
+  "modified": "2026-12-03",
+  "hash": "336a86ab839a735cd7fbdf0162dea6eb"
  },
  "src/sections/pay/guides/workplace-harassment-wage-arrears.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-02",
-  "hash": "4130f19351e97d42cb868e00be8fcd97"
+  "modified": "2026-12-03",
+  "hash": "ac23967054b816a9e313fafb363c1321"
  },
  "src/sections/pay/items.json": {
   "published": "2026-11-03",
@@ -376,33 +376,33 @@
  },
  "src/sections/youth/guides/job-leap-incentive.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "a7e044ab88cc9d13cb2cf1d5b74c4cfc"
+  "modified": "2026-12-03",
+  "hash": "a981df54f193284b6dd006e0fdb78c1c"
  },
  "src/sections/youth/guides/national-employment-support.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "2845402119be59d64a0bd2dde3807729"
+  "modified": "2026-12-03",
+  "hash": "2f32ab5bc4a63955ca76c8c41e532a94"
  },
  "src/sections/youth/guides/tomorrow-learning-card.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-02",
-  "hash": "368aaa2efeead4faccfb055b5835f652"
+  "modified": "2026-12-03",
+  "hash": "949750b26483ee42479f5c77d5eb242c"
  },
  "src/sections/youth/guides/transit-pass-calculator.html": {
   "published": "2026-11-11",
-  "modified": "2026-12-02",
-  "hash": "51872bc43e553fffc4c7d717bceac16e"
+  "modified": "2026-12-03",
+  "hash": "38a6429fe490b34313a3a03f9a0e2ee0"
  },
  "src/sections/youth/guides/youth-housing.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "1882b6eb24598e5fd9e669cc61eb3474"
+  "modified": "2026-12-03",
+  "hash": "13c0645e855033d8f5daa333405da50c"
  },
  "src/sections/youth/guides/youth-portal.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-02",
-  "hash": "faa393267f67ef6530c7952cc3162776"
+  "modified": "2026-12-03",
+  "hash": "d3bf98b2ece807c54c374de3f2ade83a"
  },
  "src/sections/youth/items.json": {
   "published": "2026-11-03",
