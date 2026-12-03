@@ -316,3 +316,7 @@ main h1{font-family:var(--hand);font-weight:400;font-size:clamp(2.1rem,5.5vw,2.8
 .lp-g .run.we,.lp-g .run:not(.hol):not(.lv){background:#fff3a8;color:var(--ink)}
 .lp-g .lv{background:var(--pen) !important;color:#fff !important;font-weight:700}
 @media print{.lp-tools,.lp-list button{display:none}}
+
+/* 글 맨 위 핵심 답 (AI 답변·검색 요약 인용용) */
+.answer{margin:14px 0 22px;padding:14px 16px;background:var(--card,#fff);border-left:5px solid var(--accent,#7a44c2);border-radius:var(--radius,6px);box-shadow:0 1px 0 rgba(0,0,0,.06);line-height:1.7}
+.answer-tag{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:999px;background:var(--accent,#7a44c2);color:#fff;font-size:13px;font-weight:700;vertical-align:1px}
