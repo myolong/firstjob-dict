@@ -246,8 +246,8 @@
  },
  "src/sections/office/guides/business-loanwords.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "e04938de990fcccff5868bd35c119063"
+  "modified": "2026-12-07",
+  "hash": "ba94ee6a3c658eecf792fd9d2dc0e728"
  },
  "src/sections/office/guides/business-manners.html": {
   "published": "2026-11-10",
@@ -286,8 +286,8 @@
  },
  "src/sections/office/section.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-23",
-  "hash": "d1055656d6d29a4f9802589631215ce9"
+  "modified": "2026-12-07",
+  "hash": "a7bbe2d3c7238f1f8cddf040b58c3c7d"
  },
  "src/sections/pay/guides/annual-leave-planner.html": {
   "published": "2026-11-20",
