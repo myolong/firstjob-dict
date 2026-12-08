@@ -161,8 +161,8 @@
  },
  "src/sections/first-salary/guides/payslip.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "8e2a3daaeae51677445ce0ebe944f6d2"
+  "modified": "2026-12-08",
+  "hash": "ca468571410b1ba702a8bfa7f38778e6"
  },
  "src/sections/first-salary/guides/revolving.html": {
   "published": "2026-11-04",
@@ -299,6 +299,11 @@
   "modified": "2026-12-03",
   "hash": "338721ed4a376fa57f31fde92bcd19fb"
  },
+ "src/sections/pay/guides/bonus-pay.html": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08",
+  "hash": "5ca338ef251d945c4d0ab249318a422c"
+ },
  "src/sections/pay/guides/changes-2027.html": {
   "published": "2026-12-01",
   "modified": "2026-12-03",
@@ -336,18 +341,23 @@
  },
  "src/sections/pay/guides/salary-convert.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "ce5ac65e44e25268c2f43650735eaf3c"
+  "modified": "2026-12-08",
+  "hash": "141d24785968d94b9bd6f23ccea488b6"
+ },
+ "src/sections/pay/guides/salary-negotiation.html": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08",
+  "hash": "f04f3a556880e1ffe93e045550a8bea0"
  },
  "src/sections/pay/guides/severance.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "8fe0e2d67a811f971457e105b15a1490"
+  "modified": "2026-12-08",
+  "hash": "9e2ef364dab5721f759e9ae3824889d4"
  },
  "src/sections/pay/guides/take-home.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "d8f7cfda8b9830f9bcb994c24b0c1a41"
+  "modified": "2026-12-08",
+  "hash": "219ab9060500600ada04ed193835142b"
  },
  "src/sections/pay/guides/unemployment.html": {
   "published": "2026-11-03",
@@ -366,8 +376,8 @@
  },
  "src/sections/pay/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-12-01",
-  "hash": "b59aa365c4424d80914a3d6a5fb2c2c8"
+  "modified": "2026-12-08",
+  "hash": "81f961119f2245013a28a88f33465aab"
  },
  "src/sections/pay/section.json": {
   "published": "2026-11-03",
