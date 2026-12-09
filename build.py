@@ -318,6 +318,7 @@ def layout(*, title, description, path, body, sections, json_ld=None, page_title
     <p>이 사이트의 계산 결과와 정보는 일반적인 상황을 기준으로 한 참고용입니다. 실제 금액과 자격은 회사 급여명세서와 고용노동부·고용24·국민연금공단 등 공식 안내를 우선해 주세요.</p>
     <p class="footer-links">
       <a href="{url('/about/')}">사이트 소개</a> ·
+      <a href="{url('/updates/')}">업데이트 기록</a> ·
       <a href="{url('/privacy/')}">개인정보처리방침</a> ·
       <a href="{url('/contact/')}">문의</a>
     </p>
@@ -642,7 +643,7 @@ def build_static_pages(sections):
 <ul>
 <li><strong>공식 자료로 확인합니다.</strong> 급여·퇴직금·연차·최저임금처럼 법으로 정해진 내용은 국가법령정보센터의 현행 법령과 고용노동부·국세청 등 담당 기관의 안내를 보고 씁니다. 각 글 아래 '관련 공식 자료'에 확인한 출처를 적어 둡니다.</li>
 <li><strong>숫자는 예시로 보여 줍니다.</strong> "월급 300만원이면 얼마"처럼 실제 숫자를 넣은 예시를 함께 실어, 계산기 결과를 어떻게 읽는지 알 수 있게 합니다.</li>
-<li><strong>해마다 고칩니다.</strong> 최저임금, 4대보험 요율, 각종 상한액은 매년 바뀝니다. 새해가 되면 바뀐 기준을 확인해 계산기와 글을 고치고, 글마다 작성일과 최종 수정일을 표시합니다.</li>
+<li><strong>해마다 고칩니다.</strong> 최저임금, 4대보험 요율, 각종 상한액은 매년 바뀝니다. 새해가 되면 바뀐 기준을 확인해 계산기와 글을 고치고, 글마다 작성일과 최종 수정일을 표시합니다 언제 무엇을 고쳤는지는 <a href="{url('/updates/')}">업데이트 기록</a>에 남깁니다.</li>
 <li><strong>답부터 적습니다.</strong> 글 맨 위 '핵심 답'에 질문에 대한 답을 숫자와 함께 한두 문장으로 먼저 적고, 계산 방법과 예외는 그 아래에 풀어 씁니다.</li>
 <li><strong>특정 상품을 권하지 않습니다.</strong> 보험사, 카드, 대출, 자동차 브랜드 등 특정 회사나 상품을 추천하지 않습니다. 고르는 기준과 비교하는 방법까지만 안내합니다.</li>
 </ul>
@@ -689,6 +690,29 @@ def build_static_pages(sections):
 <p>문의 시 받은 이메일 주소는 답변에만 사용하며, 자세한 내용은 <a href="{url('/privacy/')}">개인정보처리방침</a>을 참고해 주세요.</p>
 """),
     }
+    updates = json.loads((SRC / "updates.json").read_text(encoding="utf-8"))
+    recent = sorted((g for s in sections for g in s["guides"]), key=lambda g: page_dates(g["file"])[0], reverse=True)[:10]
+    pages["/updates/"] = ("업데이트 기록", f"{SITE_NAME}에 새로 쓴 글과 고친 내용을 날짜순으로 정리했습니다. 요율·최저임금처럼 해마다 바뀌는 기준을 언제 반영했는지 확인할 수 있습니다.", f"""
+<h1>업데이트 기록</h1>
+<p>{esc(SITE_NAME)}은 한 번 쓰고 끝나는 글이 아니라 기준이 바뀔 때마다 고치는 컨닝페이퍼입니다. 새로 쓴 글, 보강한 내용, 해마다 바뀌는 기준을 반영한 날짜를 이곳에 남깁니다. 각 글에도 작성일과 최종 수정일이 표시되어 있습니다.</p>
+<h2>정기적으로 고치는 것</h2>
+<ul>
+<li><strong>매년 1월</strong>: 최저임금, 4대보험 요율, 실업급여 상·하한액, 간이세액표, 출산·육아휴직 급여 상한을 새해 기준으로 바꿉니다.</li>
+<li><strong>매년 7월</strong>: 국민연금 기준소득월액 상·하한을 바꿉니다.</li>
+<li><strong>공고가 나올 때</strong>: 청년 지원제도 신청 기간과 금액, 교통비 환급 기준, 연말정산 일정처럼 해마다 공고되는 내용을 고칩니다.</li>
+<li><strong>법이 바뀔 때</strong>: 근로기준법·소득세법 등 관련 법령 개정 내용을 확인해 해당 글을 고칩니다.</li>
+</ul>
+<h2>최근 새로 쓴 글</h2>
+<ul>{"".join(f'<li><a href="{url(g["path"])}">{esc(g["title"])}</a> ({page_dates(g["file"])[0]})</li>' for g in recent)}</ul>
+<h2>날짜별 기록</h2>
+<table>
+<thead><tr><th>날짜</th><th>바뀐 내용</th></tr></thead>
+<tbody>
+{"".join(f"<tr><td>{esc(d)}</td><td>{esc(t)}</td></tr>" for d, t in updates)}
+</tbody>
+</table>
+<p>잘못된 내용이나 바뀐 기준을 발견하면 <a href="{url('/contact/')}">문의 페이지</a>로 알려 주세요.</p>
+""")
     for path, (title, desc, body) in pages.items():
         ld = None
         if path == "/about/":
@@ -736,7 +760,7 @@ def llms_txt(sections):
 
 def build_meta_files(sections):
     guides = [g for s in sections for g in s["guides"]]
-    paths = ["/"] + [s["path"] for s in sections] + [g["path"] for g in guides] + ["/about/", "/privacy/", "/contact/"]
+    paths = ["/"] + [s["path"] for s in sections] + [g["path"] for g in guides] + ["/about/", "/updates/", "/privacy/", "/contact/"]
     entries = "\n".join(f"  <url><loc>{SITE_URL}{p}</loc><lastmod>{LASTMOD.get(p, max(LASTMOD.values(), default=UPDATED))}</lastmod></url>" for p in paths)
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n',
