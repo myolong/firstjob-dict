@@ -76,8 +76,8 @@
  },
  "src/sections/first-day/guides/first-week.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "e84b8296a01021cfd14f7b612f10f11b"
+  "modified": "2026-12-09",
+  "hash": "456e43e906e25d5724d7342e43fec567"
  },
  "src/sections/first-day/guides/probation.html": {
   "published": "2026-12-01",
@@ -96,8 +96,8 @@
  },
  "src/sections/first-home/guides/first-week.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "95f719c93cca8f7c1ee09cd27a9d8ef6"
+  "modified": "2026-12-09",
+  "hash": "ba05c60c7b9f92f84327f68b0555edd4"
  },
  "src/sections/first-home/guides/jeonse-vs-wolse.html": {
   "published": "2026-11-12",
@@ -111,8 +111,8 @@
  },
  "src/sections/first-home/guides/move-in-report.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "df951fef4cf2411dcf3206ee8d934819"
+  "modified": "2026-12-09",
+  "hash": "7b91460761c67c28a46f8b40e58287f3"
  },
  "src/sections/first-home/guides/registry-check.html": {
   "published": "2026-11-27",
@@ -141,8 +141,8 @@
  },
  "src/sections/first-salary/guides/budget-planner.html": {
   "published": "2026-11-05",
-  "modified": "2026-12-03",
-  "hash": "d60c9e449c4284c8bb79a054398ad316"
+  "modified": "2026-12-09",
+  "hash": "78a9291e8ea1990699dbf7adf8b913b9"
  },
  "src/sections/first-salary/guides/check-vs-credit-card.html": {
   "published": "2026-11-04",
@@ -216,8 +216,8 @@
  },
  "src/sections/insurance/guides/pension-compare.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "7b1f5cf32b0308a695c0375590b4721b"
+  "modified": "2026-12-09",
+  "hash": "0677d4739ab3faf3a1ff0215e6b4696b"
  },
  "src/sections/insurance/guides/retirement-pension.html": {
   "published": "2026-11-03",
@@ -256,8 +256,8 @@
  },
  "src/sections/office/guides/email-basics.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "25691854933a07b2ecae01679731a3bc"
+  "modified": "2026-12-09",
+  "hash": "50baf2e88146a9165aa0f9b90af361ee"
  },
  "src/sections/office/guides/excel-functions.html": {
   "published": "2026-11-07",
@@ -361,8 +361,8 @@
  },
  "src/sections/pay/guides/unemployment.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "8a75dd1fc6b5d56fe9d3343a8eded5b4"
+  "modified": "2026-12-09",
+  "hash": "6158d6558e6ef758d9cce2e394ba08ea"
  },
  "src/sections/pay/guides/weekly-holiday-pay.html": {
   "published": "2026-11-03",
@@ -411,8 +411,8 @@
  },
  "src/sections/youth/guides/youth-portal.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "d3bf98b2ece807c54c374de3f2ade83a"
+  "modified": "2026-12-09",
+  "hash": "35cd19dd173bf5c1626ba343960365a0"
  },
  "src/sections/youth/items.json": {
   "published": "2026-11-03",
