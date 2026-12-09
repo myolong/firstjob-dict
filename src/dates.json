@@ -241,8 +241,8 @@
  },
  "src/sections/office/guides/abbreviations.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "060808b683e87ac6873e533445f689f9"
+  "modified": "2026-12-09",
+  "hash": "e0d1bfb843a46eaf9144680d1387b7af"
  },
  "src/sections/office/guides/business-loanwords.html": {
   "published": "2026-11-03",
@@ -271,8 +271,8 @@
  },
  "src/sections/office/guides/reporting.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "b47aec60d4f6971aaaa3e624711b01c2"
+  "modified": "2026-12-09",
+  "hash": "1fddb8a66aab70de1d8c24150e2b2381"
  },
  "src/sections/office/guides/wedding-funeral-money.html": {
   "published": "2026-11-09",
@@ -281,8 +281,8 @@
  },
  "src/sections/office/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-23",
-  "hash": "cbb6ea24da9cffb8c0534be01030e89b"
+  "modified": "2026-12-09",
+  "hash": "7ec81b189efc7258951293d3d8a30788"
  },
  "src/sections/office/section.json": {
   "published": "2026-11-03",
