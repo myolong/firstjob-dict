@@ -109,6 +109,35 @@
 ]
 },
 {
+"name": "AOB",
+"cat": "약어",
+"mean": "기타 안건 (Any Other Business)",
+"ex": "“마지막 AOB로 송년회 일정 정할게요.”",
+"tip": "회의 안건 맨 끝 '기타'",
+"guide": "abbreviations",
+"aka": [
+"AOB뜻",
+"aob 뜻",
+"A.O.B.",
+"기타 안건"
+]
+},
+{
+"name": "필요시 (영어)",
+"cat": "약어",
+"mean": "if needed / as needed / if necessary",
+"ex": "“Feel free to reach out if needed.”",
+"tip": "메일에선 if needed가 가장 무난",
+"guide": "abbreviations",
+"aka": [
+"필요시 영어로",
+"필요시 영어",
+"if needed",
+"as needed",
+"필요하면 영어로"
+]
+},
+{
 "name": "OJT",
 "cat": "약어",
 "mean": "실무 교육 (On the Job Training)",
@@ -583,7 +612,10 @@
 "tip": "돌려 보기",
 "guide": "reporting",
 "aka": [
-"회람뜻"
+"회람뜻",
+"회람하다",
+"회람 돌리다",
+"공람"
 ]
 },
 {
