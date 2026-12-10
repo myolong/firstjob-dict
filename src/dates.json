@@ -124,10 +124,15 @@
   "modified": "2026-12-03",
   "hash": "1d459621679bc67abfb5af5a8ed0ce2a"
  },
+ "src/sections/first-home/guides/winter-utility-bills.html": {
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "hash": "9c99a9c0ac9c3159a15326750e615aea"
+ },
  "src/sections/first-home/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-27",
-  "hash": "de058e7817e9156419a7413024c4d116"
+  "modified": "2026-12-10",
+  "hash": "fec0bd864f46c09878f654dee3e3d97c"
  },
  "src/sections/first-home/section.json": {
   "published": "2026-11-03",
