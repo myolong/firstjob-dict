@@ -306,6 +306,29 @@
     bind(f, run);
   })();
 
+  /* ── 23. 연차수당 ─────────────────────────────────────── */
+  (function () {
+    var f = $('calc-leave-pay');
+    if (!f) return;
+    function run() {
+      var base = num('lvp-base'), hours = num('lvp-hours') || 8, days = num('lvp-days');
+      var monthly = $('lvp-type').value === 'month';
+      var wage = monthly ? base / 209 : base;
+      if (!wage || !days) { $('lvp-out').innerHTML = '<p class="note">월급(또는 시급)과 남은 연차 일수를 넣으면 계산됩니다.</p>'; return; }
+      var daily = wage * hours, total = daily * days;
+      var list = [];
+      if (monthly) list.push(['통상시급 (월급 ÷ 209시간)', won(wage)]);
+      list.push(['1일 통상임금 (× ' + hours + '시간)', won(daily)]);
+      list.push(['남은 연차', days + '일']);
+      var promo = $('lvp-promo').value === 'yes';
+      var note = promo
+        ? '회사가 법에서 정한 서면 촉진을 두 번 했다면 남은 연차는 수당 없이 사라질 수 있습니다. 다만 퇴사로 못 쓴 연차는 수당으로 정산됩니다.'
+        : '세전 금액입니다. 소득세와 4대보험이 붙어 실제 입금액은 조금 줄어듭니다.';
+      $('lvp-out').innerHTML = '<p class="big">' + won(total) + '<small>연차수당 (세전)</small></p>' + rows(list) + '<p class="note">' + note + '</p>';
+    }
+    bind(f, run);
+  })();
+
   /* ── 7. 자동차 할부 ────────────────────────────────────── */
   function monthlyPay(principal, ratePct, months) {
     var r = ratePct / 100 / 12;
