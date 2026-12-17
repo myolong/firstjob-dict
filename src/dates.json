@@ -294,6 +294,11 @@
   "modified": "2026-12-07",
   "hash": "a7bbe2d3c7238f1f8cddf040b58c3c7d"
  },
+ "src/sections/pay/guides/annual-leave-pay.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "1986ccc9507a86e899a6274cf08d1ca2"
+ },
  "src/sections/pay/guides/annual-leave-planner.html": {
   "published": "2026-11-20",
   "modified": "2026-12-03",
@@ -301,8 +306,8 @@
  },
  "src/sections/pay/guides/annual-leave.html": {
   "published": "2026-11-03",
-  "modified": "2026-12-03",
-  "hash": "338721ed4a376fa57f31fde92bcd19fb"
+  "modified": "2026-12-17",
+  "hash": "4ae9313cf7b92b9fe20242b1c57bda7a"
  },
  "src/sections/pay/guides/bonus-pay.html": {
   "published": "2026-12-08",
