@@ -159,6 +159,11 @@
   "modified": "2026-12-03",
   "hash": "c7eece5c143e099a61eef73686ffb33c"
  },
+ "src/sections/first-salary/guides/first-paycheck-todo.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "dcf9a0ee93c449f1ce8963af9bf3f7b3"
+ },
  "src/sections/first-salary/guides/hometax-year-end-guide.html": {
   "published": "2026-11-24",
   "modified": "2026-12-03",
@@ -191,8 +196,8 @@
  },
  "src/sections/first-salary/section.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-12",
-  "hash": "eadca2d2dd6183d696831abf259b5e0d"
+  "modified": "2026-12-18",
+  "hash": "630879359326a5ec4fd3364079e4488f"
  },
  "src/sections/insurance/guides/cancer-surgery.html": {
   "published": "2026-11-03",
@@ -259,6 +264,11 @@
   "modified": "2026-12-03",
   "hash": "9f623099760cdf660eea5573b2d30c86"
  },
+ "src/sections/office/guides/develop.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "cc6874f1cc04244c5652696cbe97cfef"
+ },
  "src/sections/office/guides/email-basics.html": {
   "published": "2026-11-03",
   "modified": "2026-12-09",
@@ -269,10 +279,20 @@
   "modified": "2026-12-03",
   "hash": "b1173121cdf97efe45bceb23f0caae3c"
  },
+ "src/sections/office/guides/follow-up.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "f79d9cfdb732ad746e355b842da9e9e7"
+ },
  "src/sections/office/guides/hangul-abbreviations.html": {
   "published": "2026-11-23",
   "modified": "2026-12-03",
   "hash": "b1dde5dca549b1cb058dc77ab4449544"
+ },
+ "src/sections/office/guides/hoeram.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "f9cb94b9fc32b328f9dde701b1df012b"
  },
  "src/sections/office/guides/reporting.html": {
   "published": "2026-11-03",
@@ -286,8 +306,8 @@
  },
  "src/sections/office/items.json": {
   "published": "2026-11-03",
-  "modified": "2026-12-09",
-  "hash": "7ec81b189efc7258951293d3d8a30788"
+  "modified": "2026-12-18",
+  "hash": "94cd2bffe54b6a07d6e01f9169655867"
  },
  "src/sections/office/section.json": {
   "published": "2026-11-03",
